@@ -1,7 +1,7 @@
 The IPTools plugin provides several commands, available as a context menu via right click. All commands work on the text that is selected in the current view.
 
 ## GeoIP Lookup
-The default configuration will make a request to [ipinfo.io][https://ipinfo.io] for GeoIP information of a selected IPv4 address. The following information will be presented in a pop-up, with each item having a "Copy" link, allowing content to be copied to the clipboard:
+The default configuration will make a request to [ipinfo.io](https://ipinfo.io) for GeoIP information of a selected IPv4 address. The following information will be presented in a pop-up, with each item having a "Copy" link, allowing content to be copied to the clipboard:
 * Organisation - This will frequently specify the Autonomous System (AS) Number
 * City
 * Region - For instance, state, principality or province
