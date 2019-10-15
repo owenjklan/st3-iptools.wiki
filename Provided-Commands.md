@@ -23,3 +23,10 @@ Details of configuring this command can be found [here](https://github.com/owenj
 Performs a WHOIS information lookup of the supplied host name. The default configuration makes a request against [whois.com](https://whois.com). The raw data of the WHOIS response is opened in a new tab.
 
 Details of configuring this command can be found [here](https://github.com/owenjklan/st3-iptools/wiki/Plugin-Settings#whois_lookup_cmd).
+
+***
+# Non-Command Menu Options
+Not all options available in the IPTools context menu are commands.
+
+## Verify SSL Requests
+This check box option indicates whether requests made to HTTPS services, such as those that drive the GeoIP and WHOIS lookup commands, will verify the validity of the SSL connection. This can be useful when IPTools is used on a network that is behind an SSL-Intercepting proxy. This option should only be unchecked when you are sure this is the right thing to do as otherwise, malicious actors could fake the relevant SSL certificates etc. and you'd be none the wiser.
